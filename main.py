@@ -1,1 +1,1 @@
-print("Hello, World!")
+print("Versão da Alteração de B")
